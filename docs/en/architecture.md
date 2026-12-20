@@ -17,7 +17,7 @@ Reproducible artifacts should preserve enough context to revisit the investigati
 Its comparison of divergence witnesses stays in the illuminator.
 No universal scientific evidence schema has been established.
 
-## Scientific communication
+## Scientific Communication
 
 A view should distinguish source observations from assumptions and identify computed results.
 It should show how a result serves as computational evidence and identify any formal proof separately.
@@ -26,15 +26,15 @@ An investigator's interpretation and any resulting recommendation should each be
 For example, a comparison of software bills of materials may leave a component unmatched.
 The reason matters.
 
-| Finding | Meaning |
-| --- | --- |
-| Absence of evidence | The available records provide no support for a match. |
-| Missing information | A field needed to assess the match is unavailable. |
-| Inapplicability | The matching rule does not apply to this kind of record. |
-| Bounded search result | The search found no match within its stated limits. |
-| Formal impossibility | A proof rules out a match under the stated assumptions. |
+| Finding               | Meaning                                                  |
+| --------------------- | -------------------------------------------------------- |
+| Absence of evidence   | The available records provide no support for a match.    |
+| Missing information   | A field needed to assess the match is unavailable.       |
+| Inapplicability       | The matching rule does not apply to this kind of record. |
+| Bounded search result | The search found no match within its stated limits.      |
+| Formal impossibility  | A proof rules out a match under the stated assumptions.  |
 
-## Accessibility and delivery
+## Accessibility and Delivery
 
 Intellectual accessibility starts with a recognizable question and explanations of unfamiliar terms.
 Technical accessibility favors an example that opens in a browser with minimal setup.

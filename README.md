@@ -16,7 +16,7 @@
 [![Links](https://github.com/structural-explainability/se-illumination-kit/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/structural-explainability/se-illumination-kit/actions/workflows/links.yml)
 [![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen.svg)](https://github.com/structural-explainability/se-illumination-kit/security)
 
-> Reusable infrastructure for building interactive investigations 
+> Reusable infrastructure for building interactive investigations
 > of structural relationships, evidence, assumptions, and change.
 
 SE Illumination Kit is a Python toolkit in development for [Structural Explainability](https://github.com/structural-explainability).

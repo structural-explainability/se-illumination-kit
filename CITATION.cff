@@ -24,7 +24,7 @@ authors:
 repository-code: "https://github.com/structural-explainability/se-illumination-kit"
 url: "https://github.com/structural-explainability/se-illumination-kit"
 
-license: MIT
+license: Apache-2.0
 
 abstract: >
   Reusable infrastructure for building interactive investigations

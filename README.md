@@ -3,15 +3,13 @@
 [![PyPI](https://img.shields.io/pypi/v/se-illumination-kit?logo=pypi&label=pypi)](https://pypi.org/project/se-illumination-kit/)
 [![Docs Site](https://img.shields.io/badge/docs-site-blue?logo=github)](https://structural-explainability.github.io/se-illumination-kit/)
 [![Repo](https://img.shields.io/badge/repo-GitHub-black?logo=github)](https://github.com/structural-explainability/se-illumination-kit)
-[![Python versions](https://img.shields.io/pypi/pyversions/se-illumination-kit?logo=python)](https://pypi.org/project/se-illumination-kit/)
 [![uv managed](https://img.shields.io/badge/uv-managed-DE5FE9?logo=uv)](https://docs.astral.sh/uv/)
 [![ty type checked](https://img.shields.io/badge/ty-type_checked-DE5FE9)](https://docs.astral.sh/ty/)
 [![Zensical docs](https://img.shields.io/badge/Zensical-docs-blue)](https://zensical.org/)
-[![License](https://img.shields.io/badge/license-MIT-yellow.svg)](https://github.com/structural-explainability/se-illumination-kit/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/structural-explainability/se-illumination-kit/blob/main/LICENSE)
 
 [![CI](https://github.com/structural-explainability/se-illumination-kit/actions/workflows/ci-python-zensical.yml/badge.svg?branch=main)](https://github.com/structural-explainability/se-illumination-kit/actions/workflows/ci-python-zensical.yml)
 [![Docs-Deploy](https://github.com/structural-explainability/se-illumination-kit/actions/workflows/deploy-zensical.yml/badge.svg?branch=main)](https://github.com/structural-explainability/se-illumination-kit/actions/workflows/deploy-zensical.yml)
-[![Pre-Release](https://github.com/structural-explainability/se-illumination-kit/actions/workflows/pre-release.yml/badge.svg?branch=main)](https://github.com/structural-explainability/se-illumination-kit/actions/workflows/pre-release.yml)
 [![Release](https://github.com/structural-explainability/se-illumination-kit/actions/workflows/release-pypi.yml/badge.svg)](https://github.com/structural-explainability/se-illumination-kit/actions/workflows/release-pypi.yml)
 [![Links](https://github.com/structural-explainability/se-illumination-kit/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/structural-explainability/se-illumination-kit/actions/workflows/links.yml)
 [![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen.svg)](https://github.com/structural-explainability/se-illumination-kit/security)
@@ -105,7 +103,7 @@ with accessible alternatives.
 
 ## License
 
-[MIT](https://github.com/structural-explainability/se-illumination-kit/blob/main/LICENSE)
+[Apache 2.0](https://github.com/structural-explainability/se-illumination-kit/blob/main/LICENSE)
 
 ## Repository
 

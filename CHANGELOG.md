@@ -60,12 +60,16 @@ uvx pup-clean@latest
 uvx pup-clean@latest --delete
 npx markdownlint-cli2 --fix
 
-# check complexity; no output is good
-uvx radon cc src/se_illumination_kit -s -a -n C
+# check complexity; no output is good C or below is good
+uvx radon cc src -s -a -n C
+uvx radon cc src -s -a
+uvx radon mi src -s
 ```
 
-GitHub Actions updates and pinning to specific vx.y.z SHAs are required.
-The resulting GitHub configuration requires a security audit.
+Required. Update GitHub Actions and
+pin all action references to specific vx.y.z SHAs.
+Then audit the resulting GitHub configuration
+for security findings.
 Informational/ignored and some suppressed are fine.
 
 ```shell

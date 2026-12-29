@@ -13,6 +13,8 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 ### Changed
 
 - Changed license to Apache 2.0.
+- Updated the shared project files with `pup-up`.
+- Docs deployment uses no caches, so that old files are never published.
 
 ---
 
